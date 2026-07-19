@@ -60,3 +60,27 @@ Step 2 — Clone your fork to your computer:
 Now your fork is on your computer. You can edit it locally, then push changes back to your fork on GitHub.
 
     💡 Fork vs. Clone — the difference: Fork copies a repo from one GitHub account to yours (stays in the cloud). Clone copies a GitHub repo down to your laptop. If a repo is already yours, you can skip the fork and clone it directly.
+
+
+    Clone It to Your Computer
+
+    On your new GitHub repository page, click the green Code button.
+    Make sure HTTPS is selected. Copy the URL — it looks like https://github.com/yourname/my-learning-journal.git, but with your actual GitHub username in place of yourname (don't type "yourname" literally).
+    Open VS Code.
+        Windows users: if you set up WSL in pre-class, click Connect to WSL on the blue remote-window button (bottom-left) first. ⚠️ Once connected, your files live inside WSL (a Linux workspace), not in normal Windows folders — so reopen them through VS Code, not Windows File Explorer.
+    Press Ctrl+Shift+P (Windows) or Cmd+Shift+P (Mac) to open the Command Palette.
+    Type Git: Clone and select it.
+    Paste the URL you copied.
+    Choose one folder you'll remember — e.g. make a GitHub folder directly in your home folder (C:\Users\you\GitHub on Windows, /Users/you/GitHub on Mac) and always clone there. Write down where you put it.
+        ⚠️ Avoid Documents and Desktop — on many machines those are synced by OneDrive (Windows) or iCloud (Mac), and cloud sync fighting over Git's hidden files causes locked files and corrupted repos that are very hard to diagnose.
+    When prompted, click Open Repository.
+    If VS Code asks "Do you trust the authors of the files in this folder?" — click Yes, I trust the authors. (Clicking "No" silently disables Git features and it's hard to notice why. If you clicked No by accident: Ctrl+Shift+P → Workspaces: Manage Workspace Trust → Trust.)
+
+✅ Your repository is now on your computer and open in VS Code!
+
+    💡 Next time you want this project back: don't re-clone it. Open VS Code → File → Open Recent (or Open Folder → the folder from step 7). Re-cloning makes confusing duplicates.
+
+
+
+
+
